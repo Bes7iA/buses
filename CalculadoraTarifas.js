@@ -111,7 +111,7 @@ for (const pasajero of listaGeneral) {
     terminalSantiago.registrarPasajero(pasajero);
 }
 
-// mostrar las boletas virtuales de los que sí lograron añadirse
+// mostrar las boletas virtuales de los que sí lograron viajar
 console.log("\n============================================");
 console.log("======= PROCESANDO BOLETAS VIRTUALES =======");
 console.log("============================================");
